@@ -1,0 +1,33 @@
+note
+*.puml
+EXE-PD.md
+TRABALHO DE DESENVOLVIMENTO WEB BACK_2026.pdf
+*.docx
+*.doc
+
+# Maven
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.eclipse
+.settings/
+.classpath
+.project
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Variaveis de ambiente
+.env
